@@ -2,35 +2,6 @@
 
 This repository contains the artifacts used in the evaluation of the Semantic Bridging methodology. The repository is organized according to the three main stages of the proposed approach: Semantic Onboarding, Ontological Unpacking, and Recommendation Evaluation.
 
-## Repository Structure
-
-semantic_bridging/
-|
-+-- datasets/
-|   |
-|   +-- raw/
-|   |   |
-|   |   +-- entities_metadata.csv
-|   |   +-- triples.csv
-|   |
-|   +-- semantic_onboarding/
-|       |
-|       +-- entities.pl
-|       +-- triples.pl
-|
-+-- ontology_unpacking/
-|   |
-|   +-- KOA_ontological_unpacking.ipynb
-|   +-- business_intent.docx
-|   +-- rules.pl
-|
-+-- evaluation/
-|   |
-|   +-- KOA_generate_recommendations.ipynb
-|   +-- KOA_generate_recommendations_with_inference.ipynb
-|
-+-- README.txt
-
 ## Folder Descriptions
 
 1. datasets/raw/
